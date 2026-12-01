@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@archont561/tools": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "bunup": "^0.16.32"
   }
 }
