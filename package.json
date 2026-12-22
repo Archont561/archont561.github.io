@@ -22,13 +22,13 @@
   },
   "devDependencies": {
     "@archont561/tools": "workspace:*",
-    "@asamarts/alint": "^0.22.0",
-    "@ast-grep/cli": "^0.51.1",
-    "@biomejs/biome": "2.6.6",
-    "@eugeniughelbur/agents-md": "0.1.0",
+    "@asamarts/alint": "^0.24.0",
+    "@ast-grep/cli": "^0.51.4",
+    "@biomejs/biome": "2.6.11",
+    "@eugeniughelbur/agents-md": "0.3.0",
     "backlog": "^1.4.56",
-    "turbo": "^2.11.10",
-    "typescript": "^7.0.2"
+    "turbo": "^2.11.17",
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "@hey-api/json-schema-ref-parser": {
